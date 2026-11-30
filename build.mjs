@@ -226,7 +226,7 @@ const home = page({
 <section class="chapter" id="hi" style="padding-top:0"><div class="wrap">
   <div class="hello">
     <h2 class="giant">Say hi.</h2>
-    <p class="talk">${esc(site.looking)} I do my best work where one engineer is trusted with the architecture, the releases and the judgment calls in between.</p>
+    <p class="talk">${esc(site.looking)} ${esc(site.hello)}</p>
     <p class="links">${site.links.email ? `<a class="solid" href="mailto:${esc(site.links.email)}">Email me</a>` : ''}<a class="${site.links.email ? 'go' : 'solid'}" href="${site.links.linkedin}">Message me on LinkedIn</a><a class="go" href="${site.links.github}">GitHub</a></p>
   </div>
   <div class="facts-list">

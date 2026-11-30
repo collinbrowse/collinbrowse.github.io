@@ -208,5 +208,6 @@
       "when": "2016 – 2017"
     }
   ],
-  "education": "B.S. Computer Science and Mathematics–Economics, St. Lawrence University, 2016"
+  "education": "B.S. Computer Science and Mathematics–Economics, St. Lawrence University, 2016",
+  "hello": "I'm a product engineer. I like taking an app apart to see why it works: what feels intuitive, which features people actually come back for, and what can go. Then I build it to feel simple, from the architecture through the release."
 }
