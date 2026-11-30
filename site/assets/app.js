@@ -112,7 +112,7 @@
   // ---- Silver Screen: half-point rating.
   $$('[data-rate]').forEach((root) => {
     const input = $('input', root), score = $('.rate-score', root), say = $('.rate-say', root);
-    const lines = [[2, 'Walked out.'], [4, 'Fell asleep on the couch.'], [6, 'Fine for a plane.'], [7.5, 'Would recommend.'], [9, 'Telling everyone at dinner.'], [9.5, 'Rewatch tonight.'], [10, 'Best Picture.']];
+    const lines = [[2, 'Closed the tab.'], [4, 'Skimmed the top and left.'], [6, 'Fine. Nothing I would send anyone.'], [7.5, 'Worth a look.'], [9, 'Played with every demo.'], [9.5, 'Sending it to the team.'], [10, 'Booking the interview.']];
     const draw = () => {
       const v = Number(input.value) / 2;
       score.textContent = v.toFixed(1);

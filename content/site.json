@@ -7,7 +7,7 @@
   "photo": "https://github.com/collinbrowse.png?size=400",
   "intro": [
     "I'm Collin, an iOS engineer in Durango, Colorado. I spent four and a half years building physical-therapy apps at {amv}, including one I took from an empty repo to the App Store on my own.",
-    "Now I'm building four apps of my own: {silver-screen}, {crewcue}, {cash-flow} and {backcountry-ai}. I direct AI coding agents to write most of the code, and I'm strict about what they're allowed to merge. Scroll down and play with them."
+    "Now I'm building four apps of my own: {silver-screen}, which is out on the App Store, plus {crewcue}, {cash-flow} and {backcountry-ai}. I direct AI coding agents to write most of the code, and I'm strict about what they're allowed to merge. Scroll down and play with them."
   ],
   "looking": "I'm looking for my next iOS role, remote or in Colorado.",
   "description": "Collin Browse is an iOS engineer in Durango, Colorado. Portfolio: AMV ConnEx, Silver Screen, CrewCue, Cash Flow and BackcountryAI.",
@@ -208,5 +208,6 @@
       "when": "2016 – 2017"
     }
   ],
-  "education": "B.S. Computer Science and Mathematics–Economics, St. Lawrence University, 2016"
+  "education": "B.S. Computer Science and Mathematics–Economics, St. Lawrence University, 2016",
+  "hello": "I'm a product engineer. I like taking an app apart to see why it works: what feels intuitive, which features people actually come back for, and what can go. Then I build it to feel simple, from the architecture through the release."
 }

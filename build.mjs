@@ -111,7 +111,7 @@ const fill = (text) => esc(text).replace(/\{([a-z-]+)\}/g, (_, k) => k === 'amv'
 
 const ss = app['silver-screen'], cc = app['crewcue'], cf = app['cash-flow'], bc = app['backcountry-ai'];
 const ssClips = clipList(ss);
-const more = (a) => `<p class="links"><a class="solid" href="${a.id}/">More about ${esc(a.name)}</a><a class="go" href="${a.links[0].href}">Read the code</a></p>`;
+const more = (a) => `<p class="links"><a class="solid" href="${a.id}/">More about ${esc(a.name)}</a>${a.store ? `<a class="go" href="${a.store}">On the App Store</a>` : ''}<a class="go" href="${a.links[0].href}">Read the code</a></p>`;
 const title = (a, base = '') => `<div class="title-row">${icon(a, base)}<p class="version">${esc(a.platforms)}<br><b>${esc(versionOf(a))}</b>${a.release.date ? `, ${fmtDate(a.release.date)}` : ''}</p></div>`;
 
 const home = page({
@@ -226,7 +226,7 @@ const home = page({
 <section class="chapter" id="hi" style="padding-top:0"><div class="wrap">
   <div class="hello">
     <h2 class="giant">Say hi.</h2>
-    <p class="talk">${esc(site.looking)} I do my best work where one engineer is trusted with the architecture, the releases and the judgment calls in between.</p>
+    <p class="talk">${esc(site.looking)} ${esc(site.hello)}</p>
     <p class="links">${site.links.email ? `<a class="solid" href="mailto:${esc(site.links.email)}">Email me</a>` : ''}<a class="${site.links.email ? 'go' : 'solid'}" href="${site.links.linkedin}">Message me on LinkedIn</a><a class="go" href="${site.links.github}">GitHub</a></p>
   </div>
   <div class="facts-list">
@@ -261,7 +261,7 @@ const appPage = (a) => {
       <p class="talk">${esc(a.pitch)}</p>
       ${a.privacy ? `<p>${esc(a.privacy)}</p>` : ''}
       <p class="soft">${esc(a.status)}.</p>
-      <p class="links">${a.links.map((l, i) => `<a class="${i ? 'go' : 'solid'}" href="${l.href}">${esc(l.label)}</a>`).join('')}</p>
+      <p class="links">${a.store ? `<a class="solid" href="${a.store}">Get it on the App Store</a>` : ''}${a.links.map((l, i) => `<a class="${i || a.store ? 'go' : 'solid'}" href="${l.href}">${esc(l.label)}</a>`).join('')}</p>
     </div>
     <div class="phone-spot">${heroMedia}</div>
   </div>

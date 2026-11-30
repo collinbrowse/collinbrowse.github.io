@@ -8,7 +8,8 @@
   "privacy": "No account needed. Your lists, ratings and reviews stay on your device.",
   "platforms": "iPhone and iPad",
   "icon": "media/silver-screen/icon.png",
-  "status": "1.0 is on TestFlight and headed to the App Store",
+  "status": "1.0 is out on the App Store",
+  "store": "https://apps.apple.com/us/app/silver-screen-movies-tv/id6815847645",
   "source": {
     "repo": "collinbrowse/Silver-Screen",
     "tagPattern": "^testflight/(\\d+\\.\\d+\\.\\d+)\\+(\\d+)$",
@@ -71,8 +72,8 @@
     {
       "id": "search",
       "label": "Search",
-      "title": "Search that forgives typos",
-      "text": "Christopher Waltz finds Christoph Waltz."
+      "title": "Fuzzy search, ranked on device",
+      "text": "Each word is matched by prefix or a bounded Levenshtein distance, after case and diacritic folding, so Christopher Waltz finds Christoph Waltz. Close matches are re-ranked ahead of popularity. When page one has no close hit, the longer words are searched again concurrently and merged."
     },
     {
       "id": "person",
