@@ -2,15 +2,15 @@
   "name": "Collin Browse",
   "url": "https://collinbrowse.github.io",
   "location": "Durango, Colorado",
-  "role": "iOS engineer",
-  "headline": "I make iPhone apps.",
+  "role": "independent product engineer",
+  "headline": "I build apps and AI tools.",
   "photo": "https://github.com/collinbrowse.png?size=400",
   "intro": [
-    "I'm Collin, an iOS engineer in Durango, Colorado. I spent four and a half years building physical-therapy apps at {amv}, including one I took from an empty repo to the App Store on my own.",
-    "Now I'm building four apps of my own: {silver-screen}, {crewcue}, {cash-flow} and {backcountry-ai}. I direct AI coding agents to write most of the code, and I'm strict about what they're allowed to merge. Scroll down and play with them."
+    "I'm Collin, an independent product engineer in Durango, Colorado. I take an idea from an empty repo to something people use: iPhone and Android apps, the backends behind them, and the AI features and automation around them.",
+    "Before going independent I spent four and a half years at {amv}, where I took an app from an empty repo to the App Store on my own. Since then I've built four apps of my own: {silver-screen}, {crewcue}, {cash-flow} and {backcountry-ai}. Each one is a working sample of what I'd build for you. Scroll down and play with them."
   ],
-  "looking": "I'm looking for my next iOS role, remote or in Colorado.",
-  "description": "Collin Browse is an iOS engineer in Durango, Colorado. Portfolio: AMV ConnEx, Silver Screen, CrewCue, Cash Flow and BackcountryAI.",
+  "looking": "I'm taking on contract work: new apps, AI features and AI automation. Remote, US time zones. I'm also open to the right full-time role.",
+  "description": "Collin Browse is an independent product engineer in Durango, Colorado, available for contract work on apps, AI features and AI automation. Portfolio: AMV ConnEx, Silver Screen, CrewCue, Cash Flow and BackcountryAI.",
   "links": {
     "github": "https://github.com/collinbrowse",
     "linkedin": "https://www.linkedin.com/in/collinbrowse",
@@ -193,6 +193,11 @@
       "when": "2021"
     },
     {
+      "role": "Freelance iOS Developer",
+      "org": "Lend",
+      "when": "2020 – 2021"
+    },
+    {
       "role": "iOS Contractor",
       "org": "Spec-Rite Systems",
       "when": "2020"
@@ -208,5 +213,32 @@
       "when": "2016 – 2017"
     }
   ],
-  "education": "B.S. Computer Science and Mathematics–Economics, St. Lawrence University, 2016"
+  "education": "B.S. Computer Science and Mathematics–Economics, St. Lawrence University, 2016",
+  "hire": {
+    "title": "What I can build for you",
+    "intro": "This is for small teams and founders who need one person to own a product from the first prototype to the release, and use AI where it actually helps.",
+    "services": [
+      {
+        "name": "Apps, from idea to the App Store",
+        "text": "Native iPhone and Android apps, with the crash reporting, tests and automated releases that keep them healthy after launch.",
+        "proof": "I took AMV ConnEx from an empty repo to the App Store in about 13 months as its only iOS engineer, and shipped {silver-screen} to the App Store on my own."
+      },
+      {
+        "name": "AI features inside your product",
+        "text": "Search, answers and suggestions built on your own content, with citations a user can check and a model that fits your privacy needs and budget.",
+        "proof": "{backcountry-ai} answers questions from a 277,000-article library entirely on the phone. {cash-flow} cleans up and categorizes transactions with Apple's on-device model."
+      },
+      {
+        "name": "AI automation for your team",
+        "text": "Jobs that read what changed, decide what matters and hand a person a pull request or issue to approve. I also set up AI coding agents with the rules, test gates and review that make their work safe to merge.",
+        "proof": "This site updates itself: a scheduled job reads each new app release and opens a pull request only when a visitor would care. On Silver Screen, an agent can't finish until 940+ tests pass."
+      },
+      {
+        "name": "Backends and internal tools",
+        "text": "The APIs, databases and small web tools a product needs, built to handle bad networks and retries.",
+        "proof": "{crewcue} runs on a Fastify and PostgreSQL API with idempotent writes. {silver-screen} uses a Cloudflare Worker so its API key never ships in the app. Earlier, I built client websites in WordPress and Laravel."
+      }
+    ],
+    "how": "I work on fixed-scope builds, prototypes to test an idea, or ongoing part-time help. I've done this before: as the sole iOS contractor at Spec-Rite Systems, building the first version of Lend's donation app as a freelancer, and building client sites at Web Services Management. You get the code, the docs and a release pipeline you own."
+  }
 }

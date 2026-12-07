@@ -8,7 +8,7 @@
   "privacy": "No account needed. Your lists, ratings and reviews stay on your device.",
   "platforms": "iPhone and iPad",
   "icon": "media/silver-screen/icon.png",
-  "status": "1.0 is on TestFlight and headed to the App Store",
+  "status": "On the App Store",
   "source": {
     "repo": "collinbrowse/Silver-Screen",
     "tagPattern": "^testflight/(\\d+\\.\\d+\\.\\d+)\\+(\\d+)$",
@@ -26,6 +26,10 @@
     ]
   },
   "links": [
+    {
+      "label": "On the App Store",
+      "href": "https://apps.apple.com/us/app/silver-screen-movies-tv/id6815847645"
+    },
     {
       "label": "Source on GitHub",
       "href": "https://github.com/collinbrowse/Silver-Screen"

@@ -104,14 +104,14 @@ const cvToy = `<div class="stack tight" style="justify-items:center"><div class=
 </div><p class="fine cv-note">This is my own sketch of the idea, not the app. Footage and screenshots of AMV's apps belong to the company, and I don't have permission to share them here. The <a href="${site.amv.products[0].store}">App Store listing</a> shows the real thing.</p></div>`;
 
 // ---------- Home ----------
-const homeNav = `<li><a href="#apps">Apps</a></li><li class="wide"><a href="#work">Work</a></li><li class="wide"><a href="#how">How I build</a></li><li><a href="#hi">Say hi</a></li>`;
+const homeNav = `<li><a href="#hire">Hire me</a></li><li class="wide"><a href="#apps">Apps</a></li><li class="wide"><a href="#work">Work</a></li><li class="wide"><a href="#how">How I build</a></li><li><a href="#hi">Say hi</a></li>`;
 
 const appLink = (a) => `<a class="applink" href="#${a.id}">${has(a.icon) ? `<img src="${a.icon}" alt="">` : `<span class="mark">${markSvg}</span>`}${esc(a.name)}</a>`;
 const fill = (text) => esc(text).replace(/\{([a-z-]+)\}/g, (_, k) => k === 'amv' ? `<a href="#work">${esc(site.amv.company)}</a>` : app[k] ? appLink(app[k]) : '');
 
 const ss = app['silver-screen'], cc = app['crewcue'], cf = app['cash-flow'], bc = app['backcountry-ai'];
 const ssClips = clipList(ss);
-const more = (a) => `<p class="links"><a class="solid" href="${a.id}/">More about ${esc(a.name)}</a><a class="go" href="${a.links[0].href}">Read the code</a></p>`;
+const more = (a) => `<p class="links"><a class="solid" href="${a.id}/">More about ${esc(a.name)}</a><a class="go" href="${(a.links.find((l) => l.href.includes('github.com')) || a.links[0]).href}">Read the code</a></p>`;
 const title = (a, base = '') => `<div class="title-row">${icon(a, base)}<p class="version">${esc(a.platforms)}<br><b>${esc(versionOf(a))}</b>${a.release.date ? `, ${fmtDate(a.release.date)}` : ''}</p></div>`;
 
 const home = page({
@@ -121,8 +121,20 @@ const home = page({
   <h1 class="giant">${esc(site.headline)}${site.photo ? ` <span class="me"><img src="${esc(site.photo)}" alt="Collin Browse outdoors, smiling" width="168" height="168"></span>` : ''}</h1>
   <div class="intro-text">
     ${site.intro.map((p) => `<p class="talk">${fill(p)}</p>`).join('\n    ')}
-    <p class="talk">${esc(site.looking)} <a class="go" href="#hi">Say hi</a></p>
+    <p class="talk">${esc(site.looking)} <a class="go" href="#hi">Get in touch</a></p>
   </div>
+</div></section>
+
+<section class="chapter" id="hire" data-scene-section=""><div class="wrap">
+  <h2 class="big">${esc(site.hire.title)}</h2>
+  <p class="talk" style="margin-top:24px">${esc(site.hire.intro)}</p>
+  <div class="jobs">${site.hire.services.map((x) => `<div class="job">
+    <h3 class="mid" style="font-size:1.6rem">${esc(x.name)}</h3>
+    <p>${esc(x.text)}</p>
+    <p class="soft">${fill(x.proof)}</p>
+  </div>`).join('')}</div>
+  <p class="talk" style="margin-top:clamp(28px,4vw,44px)">${esc(site.hire.how)}</p>
+  <p class="links" style="margin-top:20px"><a class="solid" href="#hi">Tell me what you're building</a></p>
 </div></section>
 
 <div id="apps">
@@ -226,7 +238,7 @@ const home = page({
 <section class="chapter" id="hi" style="padding-top:0"><div class="wrap">
   <div class="hello">
     <h2 class="giant">Say hi.</h2>
-    <p class="talk">${esc(site.looking)} I do my best work where one engineer is trusted with the architecture, the releases and the judgment calls in between.</p>
+    <p class="talk">${esc(site.looking)} Tell me what you're building and where you're stuck, and I'll tell you honestly whether I'm the right person for it.</p>
     <p class="links">${site.links.email ? `<a class="solid" href="mailto:${esc(site.links.email)}">Email me</a>` : ''}<a class="${site.links.email ? 'go' : 'solid'}" href="${site.links.linkedin}">Message me on LinkedIn</a><a class="go" href="${site.links.github}">GitHub</a></p>
   </div>
   <div class="facts-list">
