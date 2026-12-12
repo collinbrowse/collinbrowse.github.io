@@ -8,21 +8,22 @@
   "privacy": "No account needed. Your lists, ratings and reviews stay on your device.",
   "platforms": "iPhone and iPad",
   "icon": "media/silver-screen/icon.png",
-  "status": "1.0 is on TestFlight and headed to the App Store",
+  "status": "1.1 is on TestFlight and headed to the App Store",
   "source": {
     "repo": "collinbrowse/Silver-Screen",
     "tagPattern": "^testflight/(\\d+\\.\\d+\\.\\d+)\\+(\\d+)$",
     "changelog": "CHANGELOG.md"
   },
   "release": {
-    "tag": "testflight/1.0.0+11",
-    "version": "1.0.0",
-    "build": "11",
-    "date": "2026-11-09",
+    "tag": "testflight/1.1.0+13",
+    "version": "1.1.0",
+    "build": "13",
+    "date": "2026-12-07",
     "notes": [
-      "Version 1.0.0, the build submitted for the first App Store release.",
-      "New screenshots and a 30-second App Store preview.",
-      "Clearer support page and privacy policy."
+      "Import a Letterboxd export: diary dates, ratings, reviews, watchlist and your lists.",
+      "Watch guides give a franchise's titles in story or release order, starting with Avengers: Doomsday.",
+      "Share a diary watch or a list as an image card.",
+      "The app is now in Spanish, French, German and Brazilian Portuguese, and says when it is offline."
     ]
   },
   "links": [
@@ -84,7 +85,7 @@
   "features": [
     {
       "title": "Lists that are yours",
-      "text": "Watched, Watchlist, and ranked custom lists. A diary keeps watch dates and rewatches.",
+      "text": "Watched, Watchlist, and ranked custom lists. A diary keeps watch dates and rewatches. Bring your history over from a Letterboxd export.",
       "image": "media/silver-screen/07-custom-list.jpg"
     },
     {
